@@ -1,69 +1,28 @@
-<div align="center">
-  <img src="cards/01-hero.svg?v=4" alt="Prateek Mohanty — introduction" width="100%">
-</div>
+<a href="https://www.gitskins.com/github-profile-readme-generator?utm_source=github_readme&amp;utm_medium=readme&amp;utm_campaign=header_image&amp;utm_content=prateek-mohanty11"><picture>
+  <source media="(prefers-color-scheme: light)" srcset="https://www.gitskins.com/api/section/map-graph?username=prateek-mohanty11&avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F196405438%3Fu%3D7bc89f5d3a30184b85cf49af559a8079d6ca5b5f%26v%3D4&mode=light&v=2026-11-11" />
+  <img src="https://www.gitskins.com/api/section/map-graph?username=prateek-mohanty11&avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F196405438%3Fu%3D7bc89f5d3a30184b85cf49af559a8079d6ca5b5f%26v%3D4&mode=dark&v=2026-11-11" width="100%" alt="A map of Prateek Mohanty's projects" />
+</picture></a>
 
-<br>
+<picture>
+  <source media="(prefers-color-scheme: light)" srcset="https://www.gitskins.com/api/section/map-legend?username=prateek-mohanty11&mode=light&v=2026-11-11" />
+  <img src="https://www.gitskins.com/api/section/map-legend?username=prateek-mohanty11&mode=dark&v=2026-11-11" width="100%" alt="Languages on the map" />
+</picture>
 
-### 💫 About Me
+<a href="https://github.com/prateek-mohanty11">GitHub</a>
 
-- 📬 **Email Me 👉** [**prateekmohanty2006@gmail.com**](mailto:prateekmohanty2006@gmail.com) For Collaboration/Project or Anything Else. 😊
-- 🔭 **I’m currently working as:** Management Head [**IIC Club**](https://www.linkedin.com/company/idea-and-innovation-cell-pmec/)  
-- 🌱 **I’m currently learning:** Computer Science Engineering at [**PMEC**](https://pmec.ac.in)  
-- 💬 **Ask me about:** Good at Solving real life problems  
-- ⚡ **Fun fact:** I Love Tech and Tech Love Me  
+<picture>
+  <source media="(prefers-color-scheme: light)" srcset="https://www.gitskins.com/api/section/atlas-about?username=prateek-mohanty11&mode=light&v=2026-11-11" />
+  <img src="https://www.gitskins.com/api/section/atlas-about?username=prateek-mohanty11&mode=dark&v=2026-11-11" width="100%" alt="About Prateek Mohanty: Code II Learn II Build II Reapeat" />
+</picture>
 
-<br>
+### Up close
 
-<div align="center">
-  <a href="https://github.com/prateek-mohanty11"><img src="cards/02-github.svg" alt="GitHub profile" width="32.5%"></a>
-  <a href="https://www.linkedin.com/in/prateek-mohanty-134806331"><img src="cards/02-linkedin.svg" alt="LinkedIn profile" width="32.5%"></a>
-  <a href="https://prateek-mohanty.vercel.app"><img src="cards/02-portfolio.svg" alt="Portfolio website" width="32.5%"></a>
-  <br>
-  <img src="cards/03-activity.svg" alt="GitHub contribution activity" width="100%">
-  <!-- FEATURED_REPOS_START -->
-<a href="https://github.com/prateek-mohanty11/Skill-risk-calculator"><img src="cards/repo-01-skill-risk-calculator.svg" alt="Skill-risk-calculator" width="100%"></a>
-<a href="https://github.com/prateek-mohanty11/Finite-automata-lexer"><img src="cards/repo-02-finite-automata-lexer.svg" alt="Finite-automata-lexer" width="100%"></a>
-<!-- FEATURED_REPOS_END -->
-  <img src="cards/99-contributions.svg" alt="GitHub contribution graph" width="100%">
-</div>
+<a href="https://github.com/prateek-mohanty11/Leetcode-DSA"><picture><source media="(prefers-color-scheme: light)" srcset="https://www.gitskins.com/api/section/map-card?username=prateek-mohanty11&i=0&r=Leetcode-DSA&mode=light&v=2026-11-11" /><img src="https://www.gitskins.com/api/section/map-card?username=prateek-mohanty11&i=0&r=Leetcode-DSA&mode=dark&v=2026-11-11" width="49%" alt="Leetcode-DSA: " /></picture></a> <a href="https://github.com/prateek-mohanty11/my-portfolio"><picture><source media="(prefers-color-scheme: light)" srcset="https://www.gitskins.com/api/section/map-card?username=prateek-mohanty11&i=1&r=my-portfolio&mode=light&v=2026-11-11" /><img src="https://www.gitskins.com/api/section/map-card?username=prateek-mohanty11&i=1&r=my-portfolio&mode=dark&v=2026-11-11" width="49%" alt="my-portfolio: " /></picture></a>
+<a href="https://github.com/prateek-mohanty11/Finite-automata-lexer"><picture><source media="(prefers-color-scheme: light)" srcset="https://www.gitskins.com/api/section/map-card?username=prateek-mohanty11&i=2&r=Finite-automata-lexer&mode=light&v=2026-11-11" /><img src="https://www.gitskins.com/api/section/map-card?username=prateek-mohanty11&i=2&r=Finite-automata-lexer&mode=dark&v=2026-11-11" width="49%" alt="Finite-automata-lexer: a web based lexical analyser using finite automata, built with python, react and vite" /></picture></a> <a href="https://github.com/prateek-mohanty11/Skill-risk-calculator"><picture><source media="(prefers-color-scheme: light)" srcset="https://www.gitskins.com/api/section/map-card?username=prateek-mohanty11&i=3&r=Skill-risk-calculator&mode=light&v=2026-11-11" /><img src="https://www.gitskins.com/api/section/map-card?username=prateek-mohanty11&i=3&r=Skill-risk-calculator&mode=dark&v=2026-11-11" width="49%" alt="Skill-risk-calculator: " /></picture></a>
 
-<br>
+<picture>
+  <source media="(prefers-color-scheme: light)" srcset="https://www.gitskins.com/api/section/atlas-log?username=prateek-mohanty11&mode=light&v=2026-11-11" />
+  <img src="https://www.gitskins.com/api/section/atlas-log?username=prateek-mohanty11&mode=dark&v=2026-11-11" width="100%" alt="The last 26 weeks of contributions, the streak and the year" />
+</picture>
 
----
-
-### 💻 Tech Stack
-<p align="center">
-  <img src="https://img.shields.io/badge/Python-3670A0?style=flat&logo=python&logoColor=ffdd54" alt="Python" />
-  <img src="https://img.shields.io/badge/React-20232a?style=flat&logo=react&logoColor=61DAFB" alt="React" />
-  <img src="https://img.shields.io/badge/TypeScript-3178C6?style=flat&logo=typescript&logoColor=white" alt="TypeScript" />
-  <img src="https://img.shields.io/badge/JavaScript-323330?style=flat&logo=javascript&logoColor=F7DF1E" alt="JavaScript" />
-  <img src="https://img.shields.io/badge/Java-ED8B00?style=flat&logo=openjdk&logoColor=white" alt="Java" />
-  <img src="https://img.shields.io/badge/C-00599C?style=flat&logo=c&logoColor=white" alt="C" />
-  <img src="https://img.shields.io/badge/TailwindCSS-38B2AC?style=flat&logo=tailwind-css&logoColor=white" alt="TailwindCSS" />
-  <img src="https://img.shields.io/badge/HTML5-E34F26?style=flat&logo=html5&logoColor=white" alt="HTML5" />
-  <img src="https://img.shields.io/badge/CSS3-1572B6?style=flat&logo=css3&logoColor=white" alt="CSS3" />
-  <img src="https://img.shields.io/badge/Pandas-150458?style=flat&logo=pandas&logoColor=white" alt="Pandas" />
-  <img src="https://img.shields.io/badge/NumPy-013243?style=flat&logo=numpy&logoColor=white" alt="NumPy" />
-  <img src="https://img.shields.io/badge/Matplotlib-ffffff?style=flat&logo=Matplotlib&logoColor=black" alt="Matplotlib" />
-  <img src="https://img.shields.io/badge/Git-F05033?style=flat&logo=git&logoColor=white" alt="Git" />
-  <img src="https://img.shields.io/badge/GitHub-121011?style=flat&logo=github&logoColor=white" alt="GitHub" />
-  <img src="https://img.shields.io/badge/Figma-F24E1E?style=flat&logo=figma&logoColor=white" alt="Figma" />
-  <img src="https://img.shields.io/badge/Canva-00C4CC?style=flat&logo=Canva&logoColor=white" alt="Canva" />
-</p>
-
----
-
-### 🌐 Connect With Me
-<p align="center">
-  <a href="https://prateek-mohanty.vercel.app"><img src="https://img.shields.io/badge/Portfolio-8A2BE2?style=flat&logo=vercel&logoColor=white" alt="Portfolio" /></a>
-  <a href="https://www.linkedin.com/in/prateek-mohanty-134806331"><img src="https://img.shields.io/badge/LinkedIn-0077B5?style=flat&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
-  <a href="https://x.com/mohanty_pr07"><img src="https://img.shields.io/badge/X-black?style=flat&logo=x&logoColor=white" alt="X" /></a>
-  <a href="https://instagram.com/prateek_forsure"><img src="https://img.shields.io/badge/Instagram-E4405F?style=flat&logo=instagram&logoColor=white" alt="Instagram" /></a>
-  <a href="https://leetcode.com/u/prateek_mohanty11/"><img src="https://img.shields.io/badge/LeetCode-FFA116?style=flat&logo=leetcode&logoColor=white" alt="LeetCode" /></a>
-</p>
-
-<div align="center">
-  <img src="https://profile-readme-generator.com/assets/snake.svg" alt="Snake animation" />
-  <br><br>
-  <a href="https://visitcount.itsvg.in"><img src="https://visitcount.itsvg.in/api?id=prateek-mohanty11&icon=0&color=0" alt="Visitor Count" /></a>
-</div>
+<sub>Project Map · drawn from my public repositories · made with <a href="https://www.gitskins.com/github-profile-readme-generator?utm_source=github_readme&amp;utm_medium=readme&amp;utm_campaign=footer&amp;utm_content=prateek-mohanty11">GitSkins</a></sub>
